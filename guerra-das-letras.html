@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Guerra das Letras</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #222;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 30px;
+        }
+
+        #botaoIniciar {
+            padding: 15px 40px;
+            font-size: 22px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        #arena {
+            position: relative;
+            width: 800px;
+            height: 200px;
+            margin: 40px auto;
+            background: #555;
+            border: 5px solid white;
+            overflow: hidden;
+        }
+
+        .extremo {
+            position: absolute;
+            top: 0;
+            width: 20px;
+            height: 100%;
+        }
+
+        #esquerda {
+            left: 0;
+            background: blue;
+        }
+
+        #direita {
+            right: 0;
+            background: red;
+        }
+
+        .jogador {
+            position: absolute;
+            top: 70px;
+            width: 60px;
+            height: 60px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 35px;
+            font-weight: bold;
+            border-radius: 10px;
+        }
+
+        #A {
+            left: 330px;
+            background: blue;
+        }
+
+        #B {
+            left: 410px;
+            background: rgb(255, 0, 0);
+        }
+
+        #mensagem {
+            font-size: 25px;
+            margin-top: 20px;
+        }
+
+        #controles {
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>⚔️ GUERRA DAS Letras ⚔️</h1>
+
+    <button id="botaoIniciar">INICIAR</button>
+
+    <div id="controles">
+        <p>
+            🔵 A: Q W A S
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            🟠 B: Ç O L P
+        </p>
+        <p style="font-size: 16px; margin-top: -10px; color: #ddd;">
+            Regra: pressione e solte a tecla para empurrar. Segurar a tecla não vale.
+        </p>
+    </div>
+
+    <div id="arena">
+
+        <div id="esquerda" class="extremo"></div>
+        <div id="direita" class="extremo"></div>
+
+        <div id="A" class="jogador">A</div>
+        <div id="B" class="jogador">B</div>
+
+    </div>
+
+    <div id="mensagem">
+        Clique em INICIAR para começar!
+    </div>
+
+    <script src="guerra-das-letras.js"></script>
+
+</body>
+
+</html>
+
